@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=120&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=65&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=150&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Uruguay&descAlignY=75&descSize=20" />
 
 </div>
 
