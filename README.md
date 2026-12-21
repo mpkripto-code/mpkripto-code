@@ -12,7 +12,7 @@ Co-founder of **[LatamNova](https://latamnova.app/)** — we build AI-powered di
 I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
 Real projects, real clients, software running in production.
 
-I also hold a university degree in **Psychopedagogy**, which shapes how I think about learning and assessment.  
+I also hold a university degree in **Education, specialising in Pedagogy and Psychology**, which shapes how I think about learning and assessment.  
 That combination is where I am taking my career next: **Educational Technology**.
 
 ---
@@ -55,7 +55,7 @@ That combination is where I am taking my career next: **Educational Technology**
 
 | Project | Description | Stack | Status |
 |----------|-------------|-------|--------|
-| 🎓 **Moodle Dev Lab** | Reproducible Moodle 5.3 LTS development environment: Docker, PHP 8.3, PostgreSQL 17, Selenium and Mailpit, with coding-standards and plugin-generator tooling. Home of my first Moodle plugin. | Docker · PHP · PostgreSQL · Bash | 🚧 In progress |
+| 🎓 **[Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab)** | Reproducible Moodle 5.3 LTS development environment: Docker, PHP 8.3, PostgreSQL 17, Selenium and Mailpit, with coding-standards and plugin-generator tooling. Documents two incompatibilities I found between the official plugin generator and Moodle 5.3. | Docker · PHP · PostgreSQL · Bash | 🟢 Public |
 | 🌎 **Senderos Brasil** | Tourism booking platform (transfers, experiences, eSIM) for the Brazilian market. Mixed cart, dynamic pricing engine and n8n orchestration. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Private |
 | 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
 | 💳 **Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
@@ -75,7 +75,7 @@ Training as a Moodle developer through **[Moodle Academy](https://moodle.academy
 | Moodle Developer Basics (program) | Moodle Academy | 🚧 In progress |
 | Moodle Developer Skills (program) | Moodle Academy | 📋 Enrolled |
 
-Along the way I set up a reproducible **Moodle 5.3** development environment (Docker, PHP 8.3, PostgreSQL 17, PHPUnit, Behat), built and installed my first plugin, and found two incompatibilities between the official plugin skeleton generator and Moodle 5.3.
+Along the way I set up a reproducible **Moodle 5.3** development environment (Docker, PHP 8.3, PostgreSQL 17, PHPUnit, Behat), built and installed my first plugin, and found two incompatibilities between the official plugin skeleton generator and Moodle 5.3 — written up in [Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab/blob/main/docs/pluginskel-moodle53-notes.md).
 
 **Where I'm heading:** LMS interoperability (LTI 1.3 and Advantage services), accessible educational software, and AI-assisted tutoring and assessment — with human oversight, not instead of it.
 
