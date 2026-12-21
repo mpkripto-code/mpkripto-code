@@ -1,20 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=150&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Uruguay&descAlignY=75&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=150&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20EdTech%20%C2%B7%20Uruguay&descAlignY=75&descSize=20" />
 
 </div>
 
-## 👋 Hey, soy Never
+## 👋 Hey, I'm Never
 
-AI Engineer & Full-Stack Developer con base en **Montevideo, Uruguay 🇺🇾**  
-Co-fundador de **[Swellio](https://swellio.com)** — construimos productos digitales con IA para empresas de LATAM.
+AI Engineer & Full-Stack Developer based in **Montevideo, Uruguay 🇺🇾**  
+Co-founder of **[Swellio](https://swellio.com)** — we build AI-powered digital products for companies across LATAM.
 
-Trabajo en la intersección entre **interfaces de usuario**, **automatización con IA** y **orquestación de flujos de negocio**.  
-Proyectos reales, clientes reales, soluciones que funcionan en producción.
+I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
+Real projects, real clients, software running in production.
+
+I also hold a university degree in **Psychopedagogy**, which shapes how I think about learning and assessment.  
+That combination is where I am taking my career next: **Educational Technology**.
 
 ---
 
-## 🛠️ Stack principal
+## 🛠️ Main stack
 
 <div align="left">
 
@@ -38,28 +41,50 @@ Proyectos reales, clientes reales, soluciones que funcionan en producción.
 
 </div>
 
+<div align="left">
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Moodle](https://img.shields.io/badge/Moodle-F98012?style=for-the-badge&logo=moodle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Featured projects
 
-| Proyecto | Descripción | Stack | Estado |
+| Project | Description | Stack | Status |
 |----------|-------------|-------|--------|
-| 🌎 **Web Senderos Brasil** | Plataforma de reservas turísticas (traslados, experiencias, eSIM) para el mercado brasileño. Carrito mixto + motor de precios dinámicos + orquestación con n8n. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Privado |
-| 🧠 **Relational OS (Agente IA)** | Sistema operativo relacional para parejas. Sincronización de datos, insights psicométricos colaborativos y flujos de invitación. | React · LangChain · OpenAI · Supabase | 🔒 Privado |
-| 💳 **Swellio Landing + Pagos** | Landing page optimizada para conversión con integración automatizada de pasarela de pagos. | React · Stripe/MercadoPago · Vercel | 🔒 Privado |
+| 🌎 **Senderos Brasil** | Tourism booking platform (transfers, experiences, eSIM) for the Brazilian market. Mixed cart, dynamic pricing engine and n8n orchestration. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Private |
+| 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
+| 💳 **Swellio Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
 
-> La mayoría de mis proyectos son privados por acuerdos con clientes.  
-> Los repositorios públicos aquí documentan arquitectura, decisiones técnicas e impacto.
+> Most of my client work is private under NDA.  
+> The public repositories here document architecture, technical decisions and impact.
 
 ---
 
-## 🧠 Actualmente aprendiendo
+## 🎓 Educational Technology
+
+Training as a Moodle developer through **[Moodle Academy](https://moodle.academy)**:
+
+- **Moodle Developer Basics** — in progress
+- **Moodle Developer Skills** — enrolled
+
+Along the way I set up a reproducible **Moodle 5.3** development environment (Docker, PHP 8.3, PostgreSQL 17, PHPUnit, Behat), built and installed my first plugin, and found two incompatibilities between the official plugin skeleton generator and Moodle 5.3.
+
+**Where I'm heading:** LMS interoperability (LTI 1.3 and Advantage services), accessible educational software, and AI-assisted tutoring and assessment — with human oversight, not instead of it.
+
+---
+
+## 🧠 Currently learning
 
 ```text
-├── LangGraph          → Agentes con memoria persistente y flujos condicionales
-├── RAG en producción  → Chunking, embeddings, vector DBs con pgvector
-├── LLMOps             → Evaluación, trazabilidad y costo por request con Langfuse
-└── AWS AI Practitioner → Certificación en curso
+├── LangGraph          → Agents with persistent memory and conditional flows
+├── RAG in production  → Chunking, embeddings, vector DBs with pgvector
+├── LLMOps             → Evaluation, tracing and cost per request with Langfuse
+├── Moodle             → Plugin APIs, access control, automated testing
+└── AWS AI Practitioner → Certification in progress
 ```
 
 ---
@@ -75,7 +100,7 @@ Proyectos reales, clientes reales, soluciones que funcionan en producción.
 
 ---
 
-## 📬 Contacto
+## 📬 Contact
 
 <div align="left">
 
