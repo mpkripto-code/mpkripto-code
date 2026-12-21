@@ -7,7 +7,7 @@
 ## 👋 Hey, I'm Never
 
 AI Engineer & Full-Stack Developer based in **Montevideo, Uruguay 🇺🇾**  
-Co-founder of **[Swellio](https://swellio.com)** — we build AI-powered digital products for companies across LATAM.
+I build AI-powered digital products for companies across LATAM.
 
 I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
 Real projects, real clients, software running in production.
@@ -57,7 +57,7 @@ That combination is where I am taking my career next: **Educational Technology**
 |----------|-------------|-------|--------|
 | 🌎 **Senderos Brasil** | Tourism booking platform (transfers, experiences, eSIM) for the Brazilian market. Mixed cart, dynamic pricing engine and n8n orchestration. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Private |
 | 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
-| 💳 **Swellio Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
+| 💳 **Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
 
 > Most of my client work is private under NDA.  
 > The public repositories here document architecture, technical decisions and impact.
@@ -105,7 +105,6 @@ Along the way I set up a reproducible **Moodle 5.3** development environment (Do
 <div align="left">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/never-navarro)
-[![Swellio](https://img.shields.io/badge/Swellio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://swellio.com)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpkripto@gmail.com)
 
 </div>
