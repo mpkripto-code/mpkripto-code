@@ -69,8 +69,11 @@ That combination is where I am taking my career next: **Educational Technology**
 
 Training as a Moodle developer through **[Moodle Academy](https://moodle.academy)**:
 
-- **Moodle Developer Basics** — in progress
-- **Moodle Developer Skills** — enrolled
+| Credential | Issuer | Status |
+|---|---|---|
+| [Moodle development environment](https://moodle.academy/badges/badge.php?hash=86131d89d5205cbab4467ab98127a63d44f0c10d) | Moodle Academy | ✅ Badge earned · Dec 2026 |
+| Moodle Developer Basics (program) | Moodle Academy | 🚧 In progress |
+| Moodle Developer Skills (program) | Moodle Academy | 📋 Enrolled |
 
 Along the way I set up a reproducible **Moodle 5.3** development environment (Docker, PHP 8.3, PostgreSQL 17, PHPUnit, Behat), built and installed my first plugin, and found two incompatibilities between the official plugin skeleton generator and Moodle 5.3.
 
@@ -105,7 +108,7 @@ Along the way I set up a reproducible **Moodle 5.3** development environment (Do
 
 <div align="left">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/never-navarro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/navarro-swellio)
 [![LatamNova](https://img.shields.io/badge/LatamNova-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://latamnova.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpkripto@gmail.com)
 
