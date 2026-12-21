@@ -108,7 +108,7 @@ Along the way I set up a reproducible **Moodle 5.3** development environment (Do
 
 <div align="left">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/navarro-swellio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nevernavarro-dev/)
 [![LatamNova](https://img.shields.io/badge/LatamNova-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://latamnova.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpkripto@gmail.com)
 
