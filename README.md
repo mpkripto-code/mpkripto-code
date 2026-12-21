@@ -7,7 +7,7 @@
 ## 👋 Hey, I'm Never
 
 AI Engineer & Full-Stack Developer based in **Montevideo, Uruguay 🇺🇾**  
-I build AI-powered digital products for companies across LATAM.
+Co-founder of **[LatamNova](https://latamnova.app/)** — we build AI-powered digital products for companies across LATAM.
 
 I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
 Real projects, real clients, software running in production.
@@ -105,6 +105,7 @@ Along the way I set up a reproducible **Moodle 5.3** development environment (Do
 <div align="left">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/never-navarro)
+[![LatamNova](https://img.shields.io/badge/LatamNova-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://latamnova.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpkripto@gmail.com)
 
 </div>
