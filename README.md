@@ -55,6 +55,7 @@ That combination is where I am taking my career next: **Educational Technology**
 
 | Project | Description | Stack | Status |
 |----------|-------------|-------|--------|
+| 🎓 **Moodle Dev Lab** | Reproducible Moodle 5.3 LTS development environment: Docker, PHP 8.3, PostgreSQL 17, Selenium and Mailpit, with coding-standards and plugin-generator tooling. Home of my first Moodle plugin. | Docker · PHP · PostgreSQL · Bash | 🚧 In progress |
 | 🌎 **Senderos Brasil** | Tourism booking platform (transfers, experiences, eSIM) for the Brazilian market. Mixed cart, dynamic pricing engine and n8n orchestration. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Private |
 | 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
 | 💳 **Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
