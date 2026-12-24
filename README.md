@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=150&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20EdTech%20%C2%B7%20Uruguay&descAlignY=75&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=150&section=header&text=Never%20Navarro&fontSize=42&fontColor=ffffff&fontAlignY=55&animation=fadeIn&desc=Full-Stack%20Developer%20%C2%B7%20EdTech%20%C2%B7%20Uruguay&descAlignY=75&descSize=20" />
 
 </div>
 
 ## 👋 Hey, I'm Never
 
-AI Engineer & Full-Stack Developer based in **Montevideo, Uruguay 🇺🇾**  
+Full-Stack Developer specialising in EdTech, Moodle and applied AI, based in **Montevideo, Uruguay 🇺🇾**  
 Co-founder of **[LatamNova](https://latamnova.app/)** — we build AI-powered digital products for companies across LATAM.
 
 I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
