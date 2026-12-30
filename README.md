@@ -4,16 +4,12 @@
 
 </div>
 
-## 👋 Hey, I'm Never
+## 👋 Hey, I'm Never Navarro Lobaina
 
-Full-Stack Developer specialising in EdTech, Moodle and applied AI, based in **Montevideo, Uruguay 🇺🇾**  
-Co-founder of **[LatamNova](https://latamnova.app/)** — we build AI-powered digital products for companies across LATAM.
+**Full-Stack Developer focused on EdTech and Moodle**, based in **Montevideo, Uruguay 🇺🇾**  
+Co-founder of **[LatamNova](https://latamnova.app/)**, where I automate processes and build AI agents.
 
-I work at the intersection of **user interfaces**, **AI automation** and **business workflow orchestration**.  
-Real projects, real clients, software running in production.
-
-I also hold a university degree in **Education, specialising in Pedagogy and Psychology**, which shapes how I think about learning and assessment.  
-That combination is where I am taking my career next: **Educational Technology**.
+I hold a university degree in **Education, specialising in Pedagogy and Psychology**, with five years of experience in teaching, curriculum planning and educational guidance. I bring both worlds together in **Educational Technology**: Moodle, online courses and AI applied to education.
 
 ---
 
@@ -49,6 +45,12 @@ That combination is where I am taking my career next: **Educational Technology**
 
 </div>
 
+- **Web:** JavaScript, TypeScript, React, Next.js, TanStack, Node.js, PHP, HTML, CSS, Tailwind
+- **Data and cloud:** SQL, PostgreSQL, Supabase, Vercel, Cloudflare Workers, Backblaze B2, Firebase, Docker
+- **Integrations:** REST APIs, webhooks, Mercado Pago, PayPal, GetNet, Pagar.me, WhatsApp (Evolution API)
+- **AI and automation:** n8n, Dify, Claude, OpenAI, Gemini, chatbots and AI agents
+- **CMS and quality:** WordPress plugin development, Git, GitHub Actions, Vitest, PHPUnit
+
 ---
 
 ## 🚀 Featured projects
@@ -56,7 +58,9 @@ That combination is where I am taking my career next: **Educational Technology**
 | Project | Description | Stack | Status |
 |----------|-------------|-------|--------|
 | 🎓 **[Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab)** | Reproducible Moodle 5.3 LTS development environment: Docker, PHP 8.3, PostgreSQL 17, Selenium and Mailpit, with coding-standards and plugin-generator tooling. Documents two incompatibilities I found between the official plugin generator and Moodle 5.3. | Docker · PHP · PostgreSQL · Bash | 🟢 Public |
-| 🌎 **Senderos Brasil** | Tourism booking platform (transfers, experiences, eSIM) for the Brazilian market. Mixed cart, dynamic pricing engine and n8n orchestration. | React · Zustand · TanStack Query · n8n · Google Maps | 🔒 Private |
+| 🛒 **E-commerce and operations platform** | Custom web store, CRM, business portals and Android app, with online payments. | React · Node.js · Supabase · Vercel · Firebase | 🔒 Private |
+| 📱 **Digital services store** | Sales, stock, resellers and AI-assisted WhatsApp support. | React · Cloudflare Workers · Supabase · PayPal | 🔒 Private |
+| 🏠 **Home services platform** | Website, dashboard and AI agent over WhatsApp, with automated tests. | Next.js · Supabase | 🔒 Private |
 | 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
 | 💳 **Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
 
@@ -67,17 +71,67 @@ That combination is where I am taking my career next: **Educational Technology**
 
 ## 🎓 Educational Technology
 
-Training as a Moodle developer through **[Moodle Academy](https://moodle.academy)**:
+### Contributions to the Moodle community
+- 🌍 **Translations (AMOS):** 186 strings accepted, 99 in Brazilian Portuguese and 87 in French.
+- 🐞 **Moodle Tracker:** reproduced two core bugs and offered tested patches, awaiting response: [MDL-74930](https://moodle.atlassian.net/browse/MDL-74930) (course copy stuck as pending) and [MDL-60839](https://moodle.atlassian.net/browse/MDL-60839) (log chart shows activity on the wrong day).
+- 🔧 **Plugin skeleton generator:** reported two incompatibilities with Moodle 5.3 ([#132](https://github.com/moodlehq/moodle-tool_pluginskel/issues/132), [#133](https://github.com/moodlehq/moodle-tool_pluginskel/issues/133)).
+- 🔔 **Grading Watch (local_gradingwatch):** my own plugin that warns about pending or overdue grading, in English, Spanish and Portuguese, with automated tests. Running in my lab, not published yet.
+- 🧪 **[Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab):** reproducible Moodle 5.3 environment with Docker, PHP 8.3 and PostgreSQL 17.
 
-| Credential | Issuer | Status |
+Moodle work is AI-assisted.
+
+### Moodle Academy (December 2026)
+
+| Credential | Status |
+|---|---|
+| [Moodle Developer Basics (program)](https://moodle.academy/badges/badge.php?hash=fb60a2cd6f673137b8214d9ecc8fea83765a044c) | ✅ Badge earned |
+| Moodle Developer Skills (program) | ✅ All six courses completed, program badge pending |
+| Make Your Plugin Moodle App Compatible | ✅ Completed |
+| [Moodle development environment](https://moodle.academy/badges/badge.php?hash=86131d89d5205cbab4467ab98127a63d44f0c10d) | ✅ Badge earned |
+| [Web Output Essentials](https://moodle.academy/badges/badge.php?hash=f578ec41c39c9a3b57fc13f176ba24fa5c2b92dd) | ✅ Badge earned |
+| [Modular Architecture and APIs](https://moodle.academy/badges/badge.php?hash=405cf62bd97be4c3f11805d6bde1d702178e1ad0) | ✅ Badge earned |
+| [Access and Security Essentials](https://moodle.academy/badges/badge.php?hash=4bd4aa97366c8725f8b1ebea5fd8c13f6d325213) | ✅ Badge earned |
+| [Accessible Development Practices](https://moodle.academy/badges/badge.php?hash=5b0f3ecd4aaa1f5c354d20a96b9e9bfc4c45c35d) | ✅ Badge earned |
+| [Unit Testing](https://moodle.academy/badges/badge.php?hash=1939c8164c8b5b0e9333d0204904613238a1c29f) | ✅ Badge earned |
+| [Moodle Architecture](https://moodle.academy/badges/badge.php?hash=4010133c4a1675560593ed7c28c486e4c572759e) | ✅ Badge earned |
+| [Moodle Database API](https://moodle.academy/badges/badge.php?hash=7cde6ddf3ede7a85341181cecaa19d47e98c0083) | ✅ Badge earned |
+| [Page Layout and Site Navigation](https://moodle.academy/badges/badge.php?hash=3b4bdf946067b23340d0cde7c5f0e1ce8be355b6) | ✅ Badge earned |
+| [Access Control and Security](https://moodle.academy/badges/badge.php?hash=bfa529ba8eeb284beb05e16a62e24dbbf267a096) | ✅ Badge earned |
+| [Moodle JavaScript](https://moodle.academy/badges/badge.php?hash=aad01258e7f02b84f6a48d4d51f8e7aac938e599) | ✅ Badge earned |
+| [Acceptance Testing with Behat](https://moodle.academy/badges/badge.php?hash=856e56bf3a216a500427794ff25172df8c691b64) | ✅ Badge earned |
+
+### Other courses
+
+| Course | Issuer | Status |
 |---|---|---|
-| [Moodle development environment](https://moodle.academy/badges/badge.php?hash=86131d89d5205cbab4467ab98127a63d44f0c10d) | Moodle Academy | ✅ Badge earned · Dec 2026 |
-| Moodle Developer Basics (program) | Moodle Academy | 🚧 In progress |
-| Moodle Developer Skills (program) | Moodle Academy | 📋 Enrolled |
+| Claude with the Anthropic API | Anthropic, May 2026 | ✅ Completed |
+| EducaIA (30 h) | UFSC, Brazil | Activities completed, certificate pending |
+| Learning Analytics: Análise de Dados Educacionais | Ifes/Cefor, Brazil | Activities completed, certificate pending |
+| Mediação Pedagógica no Moodle | Ifes/Cefor, Brazil | Activities completed, certificate pending |
 
-Along the way I set up a reproducible **Moodle 5.3** development environment (Docker, PHP 8.3, PostgreSQL 17, PHPUnit, Behat), built and installed my first plugin, and found two incompatibilities between the official plugin skeleton generator and Moodle 5.3 — written up in [Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab/blob/main/docs/pluginskel-moodle53-notes.md).
+**Where I'm heading:** LMS interoperability (LTI 1.3 and Advantage services), accessible educational software, and AI-assisted tutoring and assessment, with human oversight, not instead of it.
 
-**Where I'm heading:** LMS interoperability (LTI 1.3 and Advantage services), accessible educational software, and AI-assisted tutoring and assessment — with human oversight, not instead of it.
+---
+
+## 💼 Experience
+
+| Role | Where | When |
+|---|---|---|
+| Co-founder and Full-Stack Developer | LatamNova | 2026 – present |
+| Moodle projects and contributions | Independent | 2026 – present |
+| Purchasing and import development analyst (supplier sourcing, automation with n8n and AI agents) | Seleto Comex, Brazil | 2024 – 2025 |
+| Private Spanish teacher | Brazil | 2023 – 2024 |
+| Private tutor (Spanish, history, communication) | Cuba | 2018 – 2020 |
+| Teacher and educational counsellor | Ministry of Education, Cuba | 2013 – 2018 |
+
+## 📚 Education
+
+- **University degree in Education, specialising in Pedagogy and Psychology** · Universidad de Ciencias Pedagógicas «Pepito Tey», Cuba · 2008 – 2013
+- **Business Management** · UNIASSELVI, Brazil · 2023 – 2025 · coursework completed, degree conferral pending
+- **High school (adult education) with Technical Course in Administration** · Instituto Luxemburgo, Brazil · 2024
+- **Certificado de Habilitación como Maestro del Primer Ciclo** (primary teacher qualification) · Ministry of Education, Cuba · 2007
+
+**Languages:** Spanish (native) · Portuguese (C1) · English (B1) · French (A2) · Mandarin Chinese (A1). Self-assessed.
 
 ---
 
