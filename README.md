@@ -45,7 +45,7 @@ I hold a university degree in **Education, specialising in Pedagogy and Psycholo
 
 </div>
 
-- **Web:** JavaScript, TypeScript, React, Next.js, TanStack, Node.js, PHP, HTML, CSS, Tailwind
+- **Web:** JavaScript, TypeScript, React, Next.js, TanStack, Node.js, Deno, PHP, HTML, CSS, Tailwind, shadcn/ui, Zod
 - **Data and cloud:** SQL, PostgreSQL, Supabase, Vercel, Cloudflare Workers, Backblaze B2, Firebase, Docker
 - **Integrations:** REST APIs, webhooks, Mercado Pago, PayPal, GetNet, Pagar.me, WhatsApp (Evolution API)
 - **AI and automation:** n8n, Dify, Claude, OpenAI, Gemini, chatbots and AI agents
@@ -55,12 +55,25 @@ I hold a university degree in **Education, specialising in Pedagogy and Psycholo
 
 ## 🚀 Featured projects
 
+### ⭐ SoluWorkers (formerly Laborix) · AI SDR agent on WhatsApp
+
+Home services platform: website, admin panel and an AI agent I built that handles requests on WhatsApp.
+
+- Collects the job details and photos, identifies the trade and coordinates the visit with the technician
+- Multi-provider AI with fallback (OpenAI, Gemini, Claude), traces, prompt versioning and evaluations
+- 850+ automated tests
+
+**Stack:** TypeScript · Next.js 15 · Zod · Supabase/PostgreSQL · Vercel · Evolution API · Vitest · GitHub Actions  
+**Status:** [website online](https://laborix.link/), agent in testing · AI-assisted development · private code
+
 | Project | Description | Stack | Status |
 |----------|-------------|-------|--------|
 | 🎓 **[Moodle Dev Lab](https://github.com/mpkripto-code/moodle-dev-lab)** | Reproducible Moodle 5.3 LTS development environment: Docker, PHP 8.3, PostgreSQL 17, Selenium and Mailpit, with coding-standards and plugin-generator tooling. Documents two incompatibilities I found between the official plugin generator and Moodle 5.3. | Docker · PHP · PostgreSQL · Bash | 🟢 Public |
 | 🛒 **E-commerce and operations platform** | Custom web store, CRM, business portals and Android app, with online payments. | React · Node.js · Supabase · Vercel · Firebase | 🔒 Private |
 | 📱 **Digital services store** | Sales, stock, resellers and AI-assisted WhatsApp support. | React · Cloudflare Workers · Supabase · PayPal | 🔒 Private |
-| 🏠 **Home services platform** | Website, dashboard and AI agent over WhatsApp, with automated tests. | Next.js · Supabase | 🔒 Private |
+| 📸 **Online photo sales** | Store for selling photos online. | React · TypeScript · Supabase | 🔒 Private |
+| 📅 **WordPress appointment plugin** | Appointments with online payments, reminders and an AI agent. Extends LatePoint. | PHP · WordPress · Mercado Pago | 🔒 Private |
+| 📊 **Accounting ERP** | Management accounting with Excel import and indicators. | React · TypeScript · Supabase | 🔒 Private |
 | 🧠 **Relational OS (AI agent)** | A relational operating system for couples. Data sync, collaborative psychometric insights and invitation flows. | React · LangChain · OpenAI · Supabase | 🔒 Private |
 | 💳 **Landing + Payments** | Conversion-focused landing page with automated payment gateway integration. | React · Stripe/MercadoPago · Vercel | 🔒 Private |
 
